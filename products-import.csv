@@ -1,0 +1,21 @@
+name,description,unitPrice,stock,category
+Laptop Lenovo,Laptop para ventas corporativas,2599.90,12,tecnologia
+Mouse Logitech,Mouse inalambrico para oficina,89.90,25,tecnologia
+Silla Ergonomica,Silla para escritorio con soporte lumbar,499.00,8,mobiliario
+Teclado Mecanico,Teclado mecanico retroiluminado para oficina,159.90,30,tecnologia
+Monitor Samsung,Monitor LED de 24 pulgadas para escritorio,699.90,15,tecnologia
+Impresora HP,Impresora multifuncional para pequenas oficinas,849.50,10,tecnologia
+Audifonos Sony,Audifonos inalambricos con cancelacion de ruido,329.90,22,tecnologia
+Webcam Logitech,Webcam full HD para videollamadas,219.90,18,tecnologia
+Escritorio Ejecutivo,Escritorio amplio con acabado melamina,899.00,6,mobiliario
+Archivador Metalico,Archivador de cuatro cajones para documentos,650.00,7,mobiliario
+Papel Bond A4,Paquete de papel bond A4 de 500 hojas,24.90,120,oficina
+Lapiceros Azules,Caja de lapiceros azules de tinta gel,18.50,80,oficina
+Cuaderno Ejecutivo,Cuaderno ejecutivo cuadriculado de tapa dura,32.00,45,oficina
+Router TP-Link,Router doble banda para redes pequenas,189.90,14,tecnologia
+Disco SSD Kingston,Disco solido SSD de 1TB para laptops,389.90,20,tecnologia
+Memoria USB Sandisk,Memoria USB de 128GB para transferencia rapida,59.90,35,tecnologia
+Proyector Epson,Proyector portatil para presentaciones empresariales,1899.00,5,tecnologia
+Pizarra Acrilica,Pizarra acrilica blanca de pared,180.00,9,oficina
+Organizador Escritorio,Organizador plastico para utiles de oficina,39.90,50,oficina
+Soporte Laptop,Soporte ajustable de aluminio para laptop,119.90,16,accesorios
